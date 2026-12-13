@@ -31,7 +31,23 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+.env
+.env.*
+!.env.example
+
+# Supabase & private credentials (never commit)
+.supabase/
+supabase/.temp/
+serviceAccountKey.json
+*service-role*.json
+google-services.json
+GoogleService-Info.plist
+*firebase-adminsdk*.json
+
+# Build binaries (never commit)
+*.apk
+*.aab
+*.ipa
 
 # typescript
 *.tsbuildinfo
